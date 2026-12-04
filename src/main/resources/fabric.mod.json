@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "jupiter2011",
+  "version": "${version}",
+  "name": "Jupiter 2011",
+  "description": "A horror-adventure mod based on the Jupiter 2011 internet meme. Find the giant rocket, join the mission and survive the Keys.",
+  "authors": ["Jupiter 2011 Mod"],
+  "license": "MIT",
+  "icon": "assets/jupiter2011/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.jupiter2011.Jupiter2011Mod"],
+    "client": ["com.jupiter2011.client.Jupiter2011Client"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

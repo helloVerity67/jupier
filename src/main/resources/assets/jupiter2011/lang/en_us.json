@@ -1,0 +1,13 @@
+{
+ "itemGroup.jupiter2011.main":"Jupiter 2011",
+ "item.jupiter2011.space_gun":"Space Gun","item.jupiter2011.space_ration":"Space Ration",
+ "item.jupiter2011.wrench":"Wrench","item.jupiter2011.plunger":"Plunger",
+ "item.jupiter2011.gubby_snack":"Gubby Snack","item.jupiter2011.gubby_drink":"Gubby Drink",
+ "item.jupiter2011.safe_key":"Safe Key",
+ "item.jupiter2011.space_helmet":"Space Helmet","item.jupiter2011.space_chestplate":"Space Suit",
+ "item.jupiter2011.space_leggings":"Space Suit Pants","item.jupiter2011.space_boots":"Space Boots",
+ "block.jupiter2011.broken_toilet":"Broken Toilet","block.jupiter2011.tool_crate":"Tool Crate",
+ "block.jupiter2011.snack_crate":"Snack Crate","block.jupiter2011.drink_dispenser":"Drink Dispenser",
+ "block.jupiter2011.locker":"Locker","block.jupiter2011.escape_hatch":"Escape Capsule Hatch",
+ "entity.jupiter2011.crew_member":"Crew Member","entity.jupiter2011.key":"Key","entity.jupiter2011.gubby":"Gubby"
+}
